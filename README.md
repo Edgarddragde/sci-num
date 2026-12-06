@@ -1,4 +1,5 @@
-git clone https:/gitlab.com/libeigen/eigen.git
+DOWNLOAD DEPENDENCIES
+```git clone https:/gitlab.com/libeigen/eigen.git```
 
 TO BUILD
 ```cd eigen && mkdir build && cd build && cmake ..```
