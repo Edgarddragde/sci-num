@@ -7,8 +7,9 @@ find_package(CGAL REQUIRED)
 find_package(GMP REQUIRED)
 find_package(MPFR REQUIRED)
 
-add_executable(quant_chem main.cpp)
+add_executable(quant_chem src/react.cpp)
 
+target_include_directories(quant_chem PRIVATE include)
 target_link_libraries(quant_chem PRIVATE 
   CGAL::CGAL
   ${GMP_LIBRARIES}
