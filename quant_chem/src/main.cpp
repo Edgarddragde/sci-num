@@ -1,11 +1,4 @@
-#include <CGAL/Simple_cartesian.h>
-#include <CGAL/Exact_predicates_inexact_constructions_kernel.h>
-#include <vector>
-#include <algorithm>
-
-typedef CGAL::Exact_predicates_inexact_constructions_kernel Kernel;
-typedef Kernel::Point_2 Point_2;
-typedef Kernel::Segment_2 Segment_2;
+#include "projection.h"
 
 long factorial(int n) {
   if (n < 0) {

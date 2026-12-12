@@ -6,7 +6,7 @@ double error(double a, double b) {
   return std::abs(a - b);
 }
 
-double ctod(char *s) {
+double ctod_(char *s) {
   int i = 0;
   double value = 0.0, ten = 1.0;
   bool decimal = false;

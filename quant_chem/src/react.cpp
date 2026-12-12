@@ -1,4 +1,5 @@
 #include "conversions.h"
+#include "cgal.h"
 
 void step(double& a, double& b, double k_forward, double k_reverse, double dt) {
   const double forward_rate = k_forward * a;
@@ -19,8 +20,8 @@ int main(int argc, char* argv[]) {
     return -1;
   }
   time = ctoi(argv[1]);
-  gains = ctod(argv[2]);
-  dt = ctod(argv[3]);
+  gains = ctod_(argv[2]);
+  dt = ctod_(argv[3]);
   a = 1.0;
   b = 0.0;
   const double k_reverse = 0.25;
